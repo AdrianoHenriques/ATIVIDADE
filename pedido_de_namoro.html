@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8efdf">
+<title>Feito meio na coragem ♡</title>
+<style>
+:root{--paper:#fff9ee;--ink:#292321;--rose:#bd5968;--pink:#f4c5c8;--gold:#f4c04e;--muted:#8d8176}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background-color:#f4ead8;background-image:radial-gradient(#d9cbb6 0.7px,transparent .7px);background-size:12px 12px;color:var(--ink);font-family:Georgia,"Times New Roman",serif;display:flex;align-items:center;justify-content:center;padding:22px 12px}
+.shell{width:min(100%,680px);min-height:min(850px,calc(100vh - 44px));background:var(--paper);border:3px solid var(--ink);border-radius:23px;box-shadow:8px 9px 0 #d7cbb9;position:relative;overflow:hidden;padding:34px clamp(20px,6vw,48px);display:flex;flex-direction:column}
+.shell:before{content:"";position:absolute;inset:17px;border:1px dashed #d8cdbd;border-radius:13px;pointer-events:none}
+.corner{position:absolute;width:130px;height:130px;border:2px solid #efcbd0;border-radius:50%;right:-45px;top:-65px;opacity:.8}
+.topline{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;font-size:17px;font-style:italic;font-weight:bold}
+.page{font:13px monospace;letter-spacing:3px;color:#a79a8c}
+main{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:28px 0 18px}
+.kicker{font-style:italic;color:var(--rose);font-size:clamp(18px,4vw,25px);margin:0 0 20px}
+h1{font-size:clamp(42px,9vw,68px);line-height:.98;letter-spacing:-2px;margin:8px 0 20px}
+h1 em{color:var(--rose);font-weight:normal}
+p{font-size:clamp(17px,3.7vw,21px);line-height:1.65;margin:12px 0}
+.small{font-size:15px;color:var(--muted);font-style:italic}
+.panda{width:min(210px,54vw);height:auto;margin:8px auto 16px;filter:drop-shadow(3px 5px 0 #e4d9cb)}
+.speech{background:var(--pink);border:2px solid var(--ink);border-radius:50% 48% 45% 45%;padding:12px 22px;font-style:italic;transform:rotate(3deg);display:inline-block;margin:0 0 16px}
+button{font: bold 17px Georgia,serif;color:var(--ink);background:#fff9ee;border:3px solid var(--ink);border-radius:15px;padding:17px 25px;box-shadow:4px 5px 0 var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s;max-width:100%}
+button:hover{transform:translate(2px,2px);box-shadow:2px 3px 0 var(--ink)}
+button:active{transform:translate(4px,5px);box-shadow:none}
+button.primary{background:var(--gold);width:100%;font-size:18px}
+button.pink{background:var(--pink);width:min(100%,420px)}
+button.secondary{width:100%;margin-top:17px}
+.actions{width:min(100%,440px);margin-top:20px}
+.note{background:#fffdf7;border:1px solid #cfc3b3;box-shadow:5px 6px 0 #e5dacb;text-align:left;padding:24px clamp(17px,5vw,30px);transform:rotate(-.4deg);margin:12px 0 25px}
+.note h2{font-size:22px;color:var(--rose);font-style:italic;margin:0 0 12px}
+.note p{font-size:clamp(16px,3.4vw,19px);margin:10px 0}
+.signature{text-align:right;color:var(--rose);font-style:italic;font-size:22px;margin-top:18px}
+.hidden{display:none!important}
+.confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.confetti span{position:absolute;top:-30px;font-size:20px;animation:fall 4.5s linear infinite;opacity:.8}
+@keyframes fall{to{transform:translateY(950px) rotate(540deg);opacity:0}}
+.footer{text-align:center;color:#8b7e70;font-style:italic;font-size:15px;position:relative;z-index:1;padding-top:8px}
+.heart{color:var(--rose);font-size:28px}
+@media(max-width:480px){body{padding:10px}.shell{min-height:calc(100vh - 20px);padding:27px 19px;border-radius:18px}.shell:before{inset:11px}.topline{font-size:15px}.page{font-size:11px}.note{padding:19px 16px}button{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="corner"></div>
+  <header class="topline"><span>feito meio na coragem <span class="heart">♡</span></span><span class="page" id="pageNo">01 / 04</span></header>
+  <main>
+    <section id="cover">
+      <p class="kicker">ei, você aí</p>
+      <h1>tenho uma coisa<br>pra te <em>perguntar.</em></h1>
+      <svg class="panda" viewBox="0 0 220 220" role="img" aria-label="Desenho de um panda fofo">
+        <ellipse cx="62" cy="52" rx="34" ry="39" fill="#282323"/><ellipse cx="158" cy="52" rx="34" ry="39" fill="#282323"/>
+        <ellipse cx="110" cy="111" rx="83" ry="78" fill="#fffdf7" stroke="#292321" stroke-width="5"/>
+        <ellipse cx="77" cy="108" rx="25" ry="34" fill="#292321" transform="rotate(18 77 108)"/><ellipse cx="143" cy="108" rx="25" ry="34" fill="#292321" transform="rotate(-18 143 108)"/>
+        <ellipse cx="84" cy="108" rx="7" ry="9" fill="white"/><ellipse cx="136" cy="108" rx="7" ry="9" fill="white"/>
+        <ellipse cx="110" cy="139" rx="9" ry="7" fill="#292321"/><path d="M110 146 Q100 160 90 151 M110 146 Q120 160 130 151" fill="none" stroke="#292321" stroke-width="3" stroke-linecap="round"/>
+        <ellipse cx="48" cy="145" rx="17" ry="9" fill="#f2aeb6" opacity=".8"/><ellipse cx="172" cy="145" rx="17" ry="9" fill="#f2aeb6" opacity=".8"/>
+        <path d="M142 37 Q160 15 177 38 Q160 58 142 37Z" fill="#ef9eae" stroke="#292321" stroke-width="3"/><circle cx="160" cy="38" r="6" fill="#fff5e9"/>
+        <path d="M48 174 Q18 192 42 204 Q64 211 83 184 M172 174 Q202 192 178 204 Q156 211 137 184" fill="#292321"/>
+        <ellipse cx="110" cy="190" rx="40" ry="19" fill="#fffdf7" stroke="#292321" stroke-width="4"/>
+      </svg>
+      <p>não ri de mim antes de abrir, tá? kkkkk</p>
+      <button class="pink" onclick="show('question')">abre aqui, vai ↗</button>
+      <p class="small">feito por mim, com um tantão de nervosismo.</p>
+    </section>
+
+    <section id="question" class="hidden">
+      <p class="kicker">respira. respira.</p>
+      <svg class="panda" viewBox="0 0 220 220" role="img" aria-label="Panda com lacinho rosa">
+        <ellipse cx="62" cy="52" rx="34" ry="39" fill="#282323"/><ellipse cx="158" cy="52" rx="34" ry="39" fill="#282323"/><ellipse cx="110" cy="111" rx="83" ry="78" fill="#fffdf7" stroke="#292321" stroke-width="5"/>
+        <ellipse cx="77" cy="108" rx="25" ry="34" fill="#292321"/><ellipse cx="143" cy="108" rx="25" ry="34" fill="#292321"/><circle cx="84" cy="107" r="7" fill="white"/><circle cx="136" cy="107" r="7" fill="white"/>
+        <ellipse cx="110" cy="139" rx="9" ry="7" fill="#292321"/><path d="M110 146 Q100 160 90 151 M110 146 Q120 160 130 151" fill="none" stroke="#292321" stroke-width="3" stroke-linecap="round"/>
+        <ellipse cx="48" cy="145" rx="17" ry="9" fill="#f2aeb6"/><ellipse cx="172" cy="145" rx="17" ry="9" fill="#f2aeb6"/>
+        <path d="M142 37 Q160 15 177 38 Q160 58 142 37Z" fill="#ef9eae" stroke="#292321" stroke-width="3"/><circle cx="160" cy="38" r="6" fill="#fff5e9"/>
+      </svg>
+      <p class="kicker">a pergunta de um milhão de pandas</p>
+      <h1>quer namorar<br><em>comigo?</em></h1>
+      <p>pode pensar, mas não demora 84 anos KKKKK</p>
+      <div class="actions">
+        <button class="primary" onclick="show('celebrate')">SIM, SEU BURRO!!! ♥</button>
+        <button class="secondary" onclick="show('kind')">não é o que eu quero</button>
+      </div>
+      <p class="small">sem pressão, de verdade. quero sua resposta sincera.</p>
+    </section>
+
+    <section id="celebrate" class="hidden">
+      <div class="confetti" id="confetti"></div>
+      <p class="kicker">EU SABIA— NÃO, PERA, EU NÃO SABIA!!!</p>
+      <svg class="panda" viewBox="0 0 220 220" role="img" aria-label="Panda feliz">
+        <ellipse cx="62" cy="52" rx="34" ry="39" fill="#282323"/><ellipse cx="158" cy="52" rx="34" ry="39" fill="#282323"/><ellipse cx="110" cy="111" rx="83" ry="78" fill="#fffdf7" stroke="#292321" stroke-width="5"/>
+        <ellipse cx="77" cy="108" rx="25" ry="34" fill="#292321"/><ellipse cx="143" cy="108" rx="25" ry="34" fill="#292321"/>
+        <path d="M62 107 Q77 88 92 107 M128 107 Q143 88 158 107" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+        <path d="M92 144 Q110 166 128 144" fill="none" stroke="#292321" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="48" cy="145" rx="17" ry="9" fill="#f2aeb6"/><ellipse cx="172" cy="145" rx="17" ry="9" fill="#f2aeb6"/>
+        <path d="M142 37 Q160 15 177 38 Q160 58 142 37Z" fill="#ef9eae" stroke="#292321" stroke-width="3"/><circle cx="160" cy="38" r="6" fill="#fff5e9"/>
+      </svg>
+      <span class="speech">AAAAAAA ♡</span>
+      <h1>AAAAAAA<br><em>COISINHA!!!</em></h1>
+      <p>bora fazer essa distância passar vergonha. agora é nós dois. ♡</p>
+      <div class="note" style="text-align:center;border:2px dashed #c66a77;background:#fff0eb">
+        <strong style="color:var(--rose);font: bold 13px Arial;letter-spacing:1px">ANOTA AÍ:</strong>
+        <p><em>eu gosto MUITO de você.</em></p>
+      </div>
+      <button class="pink" onclick="show('letter')">continuar ♡</button>
+    </section>
+
+    <section id="letter" class="hidden">
+      <p class="kicker">tá, agora falando sério</p>
+      <div class="note">
+        <h2>coisinha,</h2>
+        <p>Primeiro, eu gostaria de pedir desculpas por ter demorado tanto pra fazer isso. Como você sabe, eu venho evitando abrir meu coração há um tempo, mas você tá conseguindo fazer esse cadeado se abrir um pouquinho mais.</p>
+        <p>E eu sei de tudo o que você já passou e te prometo que nunca vou fazer nem 1% do que aqueles babacas fizeram com você. E mesmo com essa distância no meio dessa desgraçaaa KKKKK eu quero tentar fazer isso dar certo.</p>
+        <p>Eu vou insistir, se você também quiser. Porque, de verdade, eu quero que dê certo com você.</p>
+        <div class="signature">— eu, obviamente ♡</div>
+      </div>
+      <button class="pink" onclick="show('end')">pronto, falei. ♡</button>
+    </section>
+
+    <section id="kind" class="hidden">
+      <p class="kicker">tudo bem, de coração.</p>
+      <svg class="panda" viewBox="0 0 220 220" role="img" aria-label="Panda tranquilo">
+        <ellipse cx="62" cy="52" rx="34" ry="39" fill="#282323"/><ellipse cx="158" cy="52" rx="34" ry="39" fill="#282323"/><ellipse cx="110" cy="111" rx="83" ry="78" fill="#fffdf7" stroke="#292321" stroke-width="5"/>
+        <ellipse cx="77" cy="108" rx="25" ry="34" fill="#292321"/><ellipse cx="143" cy="108" rx="25" ry="34" fill="#292321"/><circle cx="84" cy="108" r="7" fill="white"/><circle cx="136" cy="108" r="7" fill="white"/><ellipse cx="110" cy="139" rx="9" ry="7" fill="#292321"/><path d="M110 146 Q100 160 90 151 M110 146 Q120 160 130 151" fill="none" stroke="#292321" stroke-width="3"/>
+        <path d="M142 37 Q160 15 177 38 Q160 58 142 37Z" fill="#ef9eae" stroke="#292321" stroke-width="3"/>
+      </svg>
+      <h1>tá tudo<br><em>bem.</em> ♡</h1>
+      <p>obrigado por ser sincera comigo. não precisa se sentir mal, tá?</p>
+      <button onclick="show('cover')">voltar pro começo ↻</button>
+    </section>
+
+    <section id="end" class="hidden">
+      <p class="kicker">feito meio na coragem ♡</p>
+      <h1>que bom ter<br><em>você aqui.</em></h1>
+      <p>que essa seja a primeira página de uma história bonita, construída com carinho, respeito e sinceridade.</p>
+      <div class="heart" style="font-size:58px">♡</div>
+      <button onclick="show('cover')">ver de novo ↻</button>
+    </section>
+  </main>
+  <footer class="footer">um site, um panda e um garoto nervoso.</footer>
+</div>
+<script>
+const sections=['cover','question','celebrate','letter','kind','end'];
+function show(id){
+  sections.forEach(s=>document.getElementById(s).classList.toggle('hidden',s!==id));
+  document.getElementById('pageNo').textContent=({cover:'01 / 04',question:'02 / 04',celebrate:'03 / 04',letter:'04 / 04',kind:'♡ / ♡',end:'♡ / ♡'})[id];
+  if(id==='celebrate') makeConfetti();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function makeConfetti(){
+ const box=document.getElementById('confetti'); box.innerHTML='';
+ const symbols=['♡','✿','★','✧','♥'];
+ for(let i=0;i<34;i++){
+  const s=document.createElement('span');s.textContent=symbols[i%symbols.length];
+  s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*3)+'s';
+  s.style.animationDuration=(3.5+Math.random()*2)+'s';s.style.fontSize=(14+Math.random()*15)+'px';
+  box.appendChild(s);
+ }
+}
+</script>
+</body>
+</html>
